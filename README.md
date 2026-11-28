@@ -1,4 +1,4 @@
-# Hi 👋, my name is Steff
+# Hi 👋, my name is Nessa
 ### and I'm a Fullstack Developer with my main interest beeing NodeJS and a passion for IT-Security.
 
 🔭 I’m currently working on:
@@ -14,7 +14,7 @@
 - How to ignore meetings while working to be more efficient.
 
 📫 How to reach me:
-- Discord: **SteffTek#3664**
+- Discord: **[𝓝𝓮𝓼𝓼𝓪 ❀](https://discord.com/users/152857197821427712)**
 - Twitter: [@unHoly_ger](https://twitter.com/unHoly_ger/)
 - Website (German) [https://stefftek.de/](https://stefftek.de)
 ###### You can contact me in German (native language) or English (C2-Level).
@@ -25,7 +25,7 @@
 
 📈 Weird statistics:
 
-[![SteffTek's GitHub stats](https://github-readme-stats.vercel.app/api?username=SteffTek&show_icons=true&theme=radical)](https://github.com/SteffTek/github-readme-stats) [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SteffTek&layout=compact&show_icons=true&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
+[![Nessa's GitHub stats](https://github-readme-stats.vercel.app/api?username=SteffTek&show_icons=true&theme=radical)](https://github.com/SteffTek/github-readme-stats) [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SteffTek&layout=compact&show_icons=true&theme=radical)](https://github.com/anuraghazra/github-readme-stats)
 <!--
 **SteffTek/SteffTek** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
