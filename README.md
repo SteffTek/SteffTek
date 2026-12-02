@@ -15,7 +15,6 @@
 
 📫 How to reach me:
 - Discord: **[𝓝𝓮𝓼𝓼𝓪 ❀](https://discord.com/users/152857197821427712)**
-- Twitter: [@unHoly_ger](https://twitter.com/unHoly_ger/)
 - Website (German) [https://stefftek.de/](https://stefftek.de)
 ###### You can contact me in German (native language) or English (C2-Level).
 
